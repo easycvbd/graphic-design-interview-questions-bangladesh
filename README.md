@@ -1,52 +1,40 @@
-# 🎨 Graphic Design Interview Questions Bangladesh | গ্রাফিক ডিজাইন ইন্টারভিউ প্রশ্ন
+# Graphic Design Interview Questions Bangladesh — গ্রাফিক ডিজাইন ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Interview%20Questions-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+গ্রাফিক ডিজাইনার পদের ভাইভায় নিয়োগকর্তা **portfolio** দেখেই সিদ্ধান্ত নেন — সঙ্গে **color, font, vector ও raster** আর **print size, DPI ও CMYK**-এর মৌলিক জ্ঞান যাচাই করেন। এই পেজে **graphic designer viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Graphic Design Interview Questions Bangladesh** by **Easy CV BD** helps designers prepare for viva with sample questions and practical tips in Bangla and English.
+👉 **[লাইভ graphic design প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/graphic-design-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**গ্রাফিক ডিজাইন ইন্টারভিউ প্রশ্ন** — **Easy CV BD**-এর এই গাইড ডিজাইনার ভাইভার জন্য নমুনা প্রশ্ন ও ব্যবহারিক টিপস বাংলা ও ইংরেজিতে দেয়।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code. Sample questions only, not a full question dump.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড নেই। শুধু নমুনা প্রশ্ন, পুরো প্রশ্নের ডাম্প নয়।
+1. Which design tools do you use best?
+2. How do you choose colors and fonts for a brand?
+3. What is the difference between vector and raster?
+4. How do you handle client revision requests?
+5. Show your best portfolio work and explain it.
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Page | Link |
-|---|---|
-| 🎨 Live Graphic Design Interview Questions | https://easycvbd.com/interview-question-generator/graphic-design-interview-questions.php |
-| 🎤 All Interview Categories | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+- **Portfolio** — সেরা কাজগুলো সাজিয়ে প্রতিটির পেছনের চিন্তা ব্যাখ্যা করা
+- **Software** — Photoshop, Illustrator, Canva ও Figma-তে দক্ষতা
+- **Design basics** — color theory, typography, layout ও brand identity
+- **Print** — print size, DPI, CMYK ও RGB-এর পার্থক্য
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Which design tools do you use best? | কোন ডিজাইন টুল সবচেয়ে ভালো ব্যবহার করেন? |
-| 2 | How do you choose colors and fonts for a brand? | ব্র্যান্ডের জন্য রং ও ফন্ট কীভাবে বেছে নেন? |
-| 3 | What is the difference between vector and raster? | ভেক্টর ও রাস্টারের পার্থক্য কী? |
-| 4 | How do you handle client revision requests? | ক্লায়েন্টের সংশোধনের অনুরোধ কীভাবে সামলান? |
-| 5 | Show your best portfolio work and explain it. | আপনার সেরা পোর্টফোলিও কাজ দেখিয়ে ব্যাখ্যা করুন। |
+- প্রিন্ট ও অনলাইন — দুই ধরনের portfolio সঙ্গে নিন
+- ডিজাইন প্রক্রিয়া ধাপে ধাপে স্পষ্টভাবে ব্যাখ্যা করুন
+- ক্লায়েন্টের সংশোধন ধৈর্যের সঙ্গে সামলানোর উদাহরণ দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Carry a printed and online portfolio. | প্রিন্ট ও অনলাইন পোর্টফোলিও নিন। |
-| Explain your design process clearly. | ডিজাইন প্রক্রিয়া স্পষ্টভাবে ব্যাখ্যা করুন। |
-| Know print sizes, DPI, and CMYK basics. | প্রিন্ট সাইজ, DPI ও CMYK-এর মৌলিক জানুন। |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ graphic design category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder — visit the live page above to see the tool. / স্ক্রিনশট প্লেসহোল্ডার — টুলটি দেখতে উপরের লাইভ পেজে যান।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[Graphic Designer CV Format](https://github.com/easycvbd/graphic-designer-cv-format-bangladesh) দেখে [CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে নিন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-graphic design interview questions bangladesh, graphic designer viva bd, design job interview, গ্রাফিক ডিজাইন ইন্টারভিউ প্রশ্ন, ডিজাইনার ভাইভা, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, practice on the live Easy CV BD page. / হ্যাঁ, লাইভ Easy CV BD পেজে অনুশীলন করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Are these all questions? / এগুলোই কি সব প্রশ্ন? | No, sample questions only; see the live page for more. / না, শুধু নমুনা প্রশ্ন; আরও পেতে লাইভ পেজ দেখুন। |
+*Easy CV BD — graphic design interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
